@@ -1,0 +1,51 @@
+#sgs-preview {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    
+}
+
+.sgs-padding{
+    background: #fff;
+    padding: 10px;
+    border: 1px solid silver;
+}
+
+.sgs-image {
+    position: relative;
+}
+
+.sgs-image img {
+    max-width: 100px;
+    display: block;
+}
+
+.sgs-remove {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #d63638;
+    color: #fff;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.rfr-notice-warning{
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-left-width: 4px;
+    border-left-color: orange;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+    margin: 5px 15px 2px 0;
+    padding: 8px 12px;
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
